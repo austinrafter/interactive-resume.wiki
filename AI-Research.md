@@ -1,0 +1,1 @@
+For more detailed research and brainstorm materials, please see [here](https://github.com/candyapplecorn/speech-to-slideshow/wiki)
